@@ -1,0 +1,2 @@
+# slamigo
+Slamigo privacy policy
